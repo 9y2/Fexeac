@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "releaseDate": "1773726712",
+  "changes": [
+    "Initial FallenAnticheat release",
+    "Banning logic fix",
+    "Bug fixes",
+    "Optimizations"
+  ],
+  "changelogLink": "https://discord.com/channels/1133841093545439441/1133851755826905198/1467656492562776228"
+}
